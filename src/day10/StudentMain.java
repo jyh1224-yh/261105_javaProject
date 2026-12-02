@@ -26,6 +26,7 @@ public class StudentMain {
 		
 		s.printInfo();
 		s.printCompany();
+		
 		s.printCourse();
 		
 		System.out.println();

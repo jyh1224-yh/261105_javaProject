@@ -14,4 +14,11 @@
 	<natures>
 		<nature>org.eclipse.jdt.core.javanature</nature>
 	</natures>
+	<linkedResources>
+		<link>
+			<name>src/day01/Student.class</name>
+			<type>1</type>
+			<location>C:/Users/TJ-BU-703-P20/Downloads/Student.class</location>
+		</link>
+	</linkedResources>
 </projectDescription>
